@@ -20,6 +20,7 @@
     * simple text?
     * RDF?
     * SWRL?
+## [[Functional pyConTextNLP|functional]]
 ## unit testing
     * public corpora 
     * MTSamples?
